@@ -327,3 +327,30 @@ td.valeur { font-family: var(--police-code); }
   .version { text-align: center; }
   .cadre-logo { justify-self: center; }
 }
+
+/* Personnalisation : logo et réseaux de l'auteur */
+.logos-pied { display: inline-flex; align-items: center; gap: 0.8rem; }
+.logo-lucas {
+  height: 48px;
+  width: 48px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.15);
+  transition: transform 0.3s ease;
+}
+.logo-lucas:hover { transform: rotate(-12deg) scale(1.08); }
+.auteur { text-align: right; }
+.auteur p { margin: 0; }
+.auteur-nom { color: #fff; font-size: 0.95rem; }
+.reseaux { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.3rem 0.8rem; margin: 0.3rem 0 !important; }
+.reseaux a {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 2px solid var(--couleur-accent);
+  padding-bottom: 1px;
+}
+.reseaux a:hover { color: var(--couleur-accent); }
+@media (max-width: 700px) {
+  .auteur { text-align: center; }
+  .reseaux { justify-content: center; }
+  .logos-pied { justify-self: center; }
+}
